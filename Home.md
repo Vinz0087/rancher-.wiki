@@ -89,4 +89,10 @@ Per supporto e discussioni, unisciti al nostro [Canale della Comunità](https://
 Siamo entusiasti di supportarti nel tuo percorso di apprendimento con Kubernetes. Utilizza queste risorse per prepararti al meglio e ottenere le certificazioni desiderate. Buona fortuna!
 
 ---
+riferimenti e link utili per lo studio 
 
+1. https://github.com/kodekloudhub/certified-kubernetes-administrator-course/blob/master/docs/02-Core-Concepts/01-Core-Concepts-Section-Introduction.md
+2. https://docs.linuxfoundation.org/tc-docs/certification/tips-cka-and-ckad
+3. https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2
+4. https://www.cncf.io/training/certification/cka/
+5. https://github.com/cncf/curriculum
