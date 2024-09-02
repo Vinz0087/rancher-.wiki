@@ -1,3 +1,7 @@
+Ecco la pagina introduttiva aggiornata con l'inclusione del contributo di Vinz:
+
+---
+
 # Benvenuti nella Wiki del Corso Kubernetes
 
 ## Introduzione
@@ -5,6 +9,8 @@
 Benvenuti nella wiki del corso Kubernetes! Questa pagina è progettata per guidarvi attraverso i corsi offerti e fornirvi tutte le informazioni necessarie per preparare al meglio l'esame Certified Kubernetes Administrator (CKA) e altre certificazioni Kubernetes.
 
 Kubernetes è una delle tecnologie più avanzate e in crescita nel cloud computing, supportata da tutte le principali piattaforme cloud. Grazie alla sua capacità di gestire applicazioni complesse e scalabili, è essenziale avere una solida comprensione dei suoi concetti e strumenti.
+
+Questa wiki è stata sviluppata da **Vinz**, con l'obiettivo di fornire una risorsa completa e aggiornata per gli studenti.
 
 ## La Serie di Corsi Kubernetes
 
@@ -61,6 +67,8 @@ Anche se il corso copre il curriculum dell'esame CKA, stiamo pianificando di tra
 - Kubernetes Federation
 - Admission Controllers
 
+## Richieste di Argomenti Aggiuntivi
+
 Se desideri che vengano trattati ulteriori argomenti, segnalali [qui](https://github.com/mmumshad/kubernetes-the-hard-way) con i tag "Lecture Request" e "CKA".
 
 ## Canale della Comunità
@@ -82,4 +90,3 @@ Siamo entusiasti di supportarti nel tuo percorso di apprendimento con Kubernetes
 
 ---
 
-Se hai bisogno di ulteriori modifiche o aggiustamenti, fammi sapere!
