@@ -84,9 +84,11 @@ Per supporto e discussioni, unisciti al nostro [Canale della Comunità](https://
 - Domande sui contenuti specifici dell'esame.
 - Richieste di dettagli sull'ambiente dell'esame.
 
-## Conclusione
+## Con
+---------------------------------------------------------------------------------
 
-Siamo entusiasti di supportarti nel tuo percorso di apprendimento con Kubernetes. Utilizza queste risorse per prepararti al meglio e ottenere le certificazioni desiderate. Buona fortuna!
+
+
 
 ---
 riferimenti e link utili per lo studio 
