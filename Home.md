@@ -1,3 +1,5 @@
+![](https://kubernetes.io/it/docs/concepts/overview/components/)
+
 Ecco la pagina introduttiva aggiornata con l'inclusione del contributo di Vinz:
 
 ---
